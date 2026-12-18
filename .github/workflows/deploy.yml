@@ -26,7 +26,7 @@ jobs:
         with:
           context: .
           push: true
-          tags: $ {{ secrets.DOCKERHUB_USERNAME }}/eye-bleach:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/eye-bleach:latest
 
       - name: Trigger Render Deploy
         run: curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK_URL }}"    
