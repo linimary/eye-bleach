@@ -2,6 +2,9 @@
 
 When you need some happiness in your life - a tiny containerized web app that serves a fresh random cat picture and wholesome reminder on every visit.
 
+## Link to the deployed application:
+https://eye-bleach.onrender.com/
+
 ## Run
 
 ```bash
