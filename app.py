@@ -9,7 +9,9 @@ CAPTIONS = [
     "Debugging can wait 10 seconds. Enjoy the floof.",
     "No thoughts, just whiskers.",
     "Certified 100% pure serotonin.",
-    "You earned a break. Pet the screen gently."
+    "You earned a break. Pet the screen gently.",
+    "Drink some water. The cat insists.",
+    "Small progress is still progress. Have a purr."
 ]
 
 class EyeBleachHandler(BaseHTTPRequestHandler):
